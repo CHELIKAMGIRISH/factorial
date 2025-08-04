@@ -17,3 +17,5 @@ int main() {
     printf("Factorial of %d is %d", N, fact);
     return 0;
 }
+
+//factorial2//
